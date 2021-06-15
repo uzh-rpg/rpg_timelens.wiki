@@ -25,7 +25,9 @@ If you use this work in your research, please cite the following paper:
 
 |||
 |---|---|
-|<img src="assets/timelens_thumbnail.png" alt="Time Lens: Event-based Video Frame Interpolation"  width="300"/>|<p>S.Tulyakov*, D. Gehrig*, S. Georgoulis, J. Erbach, M. Gehrig, Y. Li, D. Scaramuzza</p><p><b>Time Lens: Event-based Video Frame Interpolation</b></p><p>IEEE Conference on Computer Vision and Pattern Recognition, 2021.</p>[PDF](http://arxiv.org/abs/2106.07286) - [Video](https://youtu.be/dVLyia-ezvo) - [Code](https://github.com/uzh-rpg/rpg_timelens) - [Slides](assets/slides.pdf)|
+|<img src="assets/timelens_thumbnail.png" alt="Time Lens: Event-based Video Frame Interpolation"  width="150"/>|<p>S.Tulyakov*, D. Gehrig*, S. Georgoulis, J. Erbach, M. Gehrig, Y. Li, D. Scaramuzza</p><p><b>Time Lens: Event-based Video Frame Interpolation</b></p><p>IEEE Conference on Computer Vision and Pattern Recognition, 2021.</p>[PDF](http://arxiv.org/abs/2106.07286) - [Video](https://youtu.be/dVLyia-ezvo) - [Code](https://github.com/uzh-rpg/rpg_timelens) - [Slides](assets/slides.pdf)|
+|||
+
 
 ## Evaluation Code
 
@@ -41,4 +43,16 @@ The test High Speed Event and RGB (HS-ERGB) dataset used in our paper [Time Lens
 </p>
 
 ## Gallery
+For more examples, visit our [project page](http://rpg.ifi.uzh.ch/timelens).
+![coke](assets/coke.gif)
+![paprika](assets/paprika.gif)
+![pouring](assets/pouring.gif)
+![water_bomb_floor](assets/water_bomb_floor.gif)
+![water_bomb_air](assets/water_bomb_air.gif)
+![tomatoes](assets/tomatoes.gif)
+![redbull](assets/redbull.gif)
+![juggling](assets/juggling.gif)
+![pan](assets/pan.gif)
+
+
 
