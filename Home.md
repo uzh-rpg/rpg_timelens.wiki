@@ -45,13 +45,13 @@ The test High Speed Event and RGB (HS-ERGB) dataset used in our paper [Time Lens
 ## Gallery
 For more examples, visit our [project page](http://rpg.ifi.uzh.ch/timelens).
 <p align="center">
-![coke](assets/coke.gif)
-![paprika](assets/paprika.gif)
-![pouring](assets/pouring.gif)
-![water_bomb_floor](assets/water_bomb_floor.gif)
-![water_bomb_air](assets/water_bomb_air.gif)
-![tomatoes](assets/tomatoes.gif)
-![redbull](assets/redbull.gif)
-![juggling](assets/juggling.gif)
-![pan](assets/pan.gif)
+<img src="assets/coke.gif" alt="TimeLens"/>
+<img src="assets/paprika.gif" alt="TimeLens"/>
+<img src="assets/pouring.gif" alt="TimeLens"/>
+<img src="assets/water_bomb_floor.gif" alt="TimeLens"/>
+<img src="assets/water_bomb_air.gif" alt="TimeLens"/>
+<img src="assets/tomatoes.gif" alt="TimeLens"/>
+<img src="assets/redbull.gif" alt="TimeLens"/>
+<img src="assets/juggling.gif" alt="TimeLens"/>
+<img src="assets/pan.gif" alt="TimeLens"/>
 </p>
