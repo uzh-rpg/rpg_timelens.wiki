@@ -44,6 +44,7 @@ The test High Speed Event and RGB (HS-ERGB) dataset used in our paper [Time Lens
 
 ## Gallery
 For more examples, visit our [project page](http://rpg.ifi.uzh.ch/timelens).
+<p align="center">
 ![coke](assets/coke.gif)
 ![paprika](assets/paprika.gif)
 ![pouring](assets/pouring.gif)
@@ -53,6 +54,4 @@ For more examples, visit our [project page](http://rpg.ifi.uzh.ch/timelens).
 ![redbull](assets/redbull.gif)
 ![juggling](assets/juggling.gif)
 ![pan](assets/pan.gif)
-
-
-
+</p>
