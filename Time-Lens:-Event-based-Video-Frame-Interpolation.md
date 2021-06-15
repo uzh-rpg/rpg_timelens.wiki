@@ -1,7 +1,3 @@
-<center>
-    <h1 style="line-height: 30px;">Time Lens: Event-based Video Frame Interpolation</h1>
-</center>
-
 <p align="center">
   <a href="https://youtu.be/dVLyia-ezvo">
     <img src="assets/timelens_yt_thumbnail_icon.png" alt="TimeLens" width="500"/>
